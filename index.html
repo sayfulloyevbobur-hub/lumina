@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Dining | Taste the Future</title>
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; margin: 0; color: #333; }
+        header { background: #1a1a1a; color: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80'); 
+                height: 60vh; background-size: cover; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center; }
+        .btn { background: #e67e22; color: white; padding: 12px 24px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 20px; }
+        .menu-section { padding: 50px 5%; text-align: center; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+        .card { border: 1px solid #ddd; padding: 15px; border-radius: 8px; }
+        .price { color: #e67e22; font-weight: bold; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">LUMINA</div>
+        <nav>Menu | Reservations | Location</nav>
+    </header>
+
+    <section class="hero">
+        <h1>Exquisite Flavors, Unforgettable Memories</h1>
+        <p>Experience the finest farm-to-table dining in the city.</p>
+        <a href="#" class="btn">Book a Table</a>
+    </section>
+
+    <section class="menu-section">
+        <h2>Our Signature Dishes</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Truffle Glazed Salmon</h3>
+                <p>Wild-caught salmon with seasonal greens.</p>
+                <p class="price">$28.00</p>
+            </div>
+            <div class="card">
+                <h3>Wagyu Beef Sliders</h3>
+                <p>Aged beef with caramelized onions.</p>
+                <p class="price">$22.00</p>
+            </div>
+            <div class="card">
+                <h3>Saffron Risotto</h3>
+                <p>Creamy Arborio rice with gold leaf.</p>
+                <p class="price">$24.00</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
